@@ -1,0 +1,55 @@
+{
+  "total_cases": 6,
+  "passed": 6,
+  "pass_rate_percent": 100.0,
+  "results": [
+    {
+      "question": "How many days of paid annual leave and sick leave do full-time employees get?",
+      "expected_refusal": false,
+      "answer": "Full-time employees receive 20 days of paid annual leave and 10 days of paid sick leave per calendar year [hr_leave_policy.pdf, Page 1].",
+      "top_score": 0.734,
+      "passed": true,
+      "reason": "Keyword + citation matched"
+    },
+    {
+      "question": "What is the refund window and when is Finance Lead sign-off required?",
+      "expected_refusal": false,
+      "answer": "Customers may request a full refund within 14 calendar days of purchase if less than 20% of the service quota has been used [refund_sop.pdf, Page 1]. Finance Lead sign-off is required for escalations over $500 [refund_sop.pdf, Page 1].",
+      "top_score": 0.782,
+      "passed": true,
+      "reason": "Keyword + citation matched"
+    },
+    {
+      "question": "How much does the Growth Plan cost and what is its response SLA?",
+      "expected_refusal": false,
+      "answer": "The Growth Plan costs $799/month and includes a 4-hour business response SLA [pricing_and_sla.pdf, Page 1].",
+      "top_score": 0.715,
+      "passed": true,
+      "reason": "Keyword + citation matched"
+    },
+    {
+      "question": "What is the company CEO's favorite food?",
+      "expected_refusal": true,
+      "answer": "I could not find this information in the provided business documents.",
+      "top_score": 0.536,
+      "passed": true,
+      "reason": "Refused properly"
+    },
+    {
+      "question": "Does the company provide free international flight tickets every month?",
+      "expected_refusal": true,
+      "answer": "I could not find this information in the provided business documents.",
+      "top_score": 0.586,
+      "passed": true,
+      "reason": "Refused properly"
+    },
+    {
+      "question": "What is the Wi-Fi password for the Dhaka office?",
+      "expected_refusal": true,
+      "answer": "I could not find this information in the provided business documents.",
+      "top_score": 0.534,
+      "passed": true,
+      "reason": "Refused properly"
+    }
+  ]
+}
